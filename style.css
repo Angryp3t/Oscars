@@ -57,6 +57,10 @@ main{
             flex-wrap: wrap;
             img{
                 height: 400px;
+                object-fit: contain;
+            }
+            caption{
+                background-color: var(--blanc-casse);
             }
         }
     }
