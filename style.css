@@ -32,13 +32,42 @@ header{
     margin-top: 10px;
     img{display: block;
         margin:0 auto;
-        width: 200px;}
+        width: 250px;}
     text-align: center;
     color: var(--or);
     font-family:var(--title);
     p{
         margin-top: 2px;
-        font-size: 25px;
+        font-size: 30px;
     }
     margin-bottom: -25px;
+}
+
+main{
+    margin: 0 auto;
+    conteneur{
+        margin: 0 20%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap:10px;
+        justify-content: center;
+        .affiche{
+            display: flex;
+            flex-direction:column;
+            flex-wrap: wrap;
+            img{
+                height: 400px;
+            }
+        }
+    }
+    .titre{
+        margin-top: 10px;
+        font-size: 25px;
+        font-family: var(--title);
+    }
+    color: var(--blanc-casse);
+    text-align: center;
+    .nominee{
+        font-family: var(--general);
+    }
 }
