@@ -59,8 +59,9 @@ main{
                 height: 400px;
                 object-fit: contain;
             }
-            caption{
+            section{
                 background-color: var(--blanc-casse);
+                color: var(--Noir);
             }
         }
     }
@@ -73,5 +74,17 @@ main{
     text-align: center;
     .nominee{
         font-family: var(--general);
+    }
+}
+
+@media screen and (max-width: 883px) and (min-width: 641px){
+    main conteneur{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 641px){
+    main conteneur{
+        grid-template-columns: repeat(1, 1fr);
     }
 }
