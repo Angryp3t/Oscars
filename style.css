@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@font-face {
+    font-family: 'Open';
+    src: url('./Ressources/polices/open-sans-condensed.light.ttf') format('truetype');
+    font-weight: 500;
+}
+
 html{
     scroll-behavior: smooth;
 }
@@ -9,8 +16,9 @@ html{
 
     /*== Polices ==*/
     --general:'Montserrat', sans-serif;
-    --title:'Open', sans-serif;
+    --title:'Open';
 }
+
 body{
     width: 100%;
     margin: 0;
@@ -18,4 +26,16 @@ body{
 
 main,footer{
     background-color: var(--Noir);
+}
+
+header{
+    margin-top: 10px;
+    img{display: block;
+        margin:0 auto;
+        width: 200px;}
+    text-align: center;
+    color: var(--or);
+    font-family:var(--title);
+    font-size: 18px;
+
 }
