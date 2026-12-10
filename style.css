@@ -45,6 +45,10 @@ header{
 
 main{
     margin: 0 auto;
+    #question{
+        padding-top: 10px;
+        padding-bottom: 25px;
+    }
     conteneur{
         margin: 0 20%;
         display: grid;
@@ -60,6 +64,7 @@ main{
                 object-fit: contain;
             }
             section{
+                padding: 5px;
                 background-color: var(--blanc-casse);
                 color: var(--Noir);
             }
@@ -75,6 +80,35 @@ main{
     .nominee{
         font-family: var(--general);
     }
+}
+
+footer{
+    padding: 30px;
+    img{display: block;
+    margin:0 auto;
+    width: 250px;}
+}
+
+main .affiche{
+    border: 2px solid var(--Noir);
+    img{
+        opacity: 50%;
+    }
+    img:hover{
+        transform: scale(1.25);
+    }
+}
+
+main .affiche img:hover{
+    transition: transform 2s;
+    transform: scale(1.25);
+    opacity: 100%;
+    border: 1px solid var(--or);
+}
+main .affiche section:hover{
+    transition: 3s;
+    background-color: var(--Noir);
+    color: var(--blanc-casse);
 }
 
 @media screen and (max-width: 883px) and (min-width: 641px){
