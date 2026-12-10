@@ -36,6 +36,9 @@ header{
     text-align: center;
     color: var(--or);
     font-family:var(--title);
-    font-size: 18px;
-
+    p{
+        margin-top: 2px;
+        font-size: 25px;
+    }
+    margin-bottom: -25px;
 }
