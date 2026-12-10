@@ -11,3 +11,11 @@ html{
     --general:'Montserrat', sans-serif;
     --title:'Open', sans-serif;
 }
+body{
+    width: 100%;
+    margin: 0;
+}
+
+main,footer{
+    background-color: var(--Noir);
+}
