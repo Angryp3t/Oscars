@@ -1,0 +1,13 @@
+html{
+    scroll-behavior: smooth;
+}
+:root {
+    /*== Couleurs ==*/
+    --blanc-casse: #fefefe;
+    --or: #a9994e;
+    --Noir: #000000;
+
+    /*== Polices ==*/
+    --general:'Montserrat', sans-serif;
+    --title:'Open', sans-serif;
+}
